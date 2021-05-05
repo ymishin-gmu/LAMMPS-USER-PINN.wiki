@@ -1,0 +1,3 @@
+FOR PINN DOCUMENTATION PLEASE SEE
+
+LAMMPS-USER-PINN/src/USER-PINN/pairstyle-pinn-documentation.pdf
